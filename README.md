@@ -1,8 +1,8 @@
-# ClinicFlow
+# Clinic Scheduling and Patient Records
 
 Scheduling and charting for small clinics, built with Next.js, TypeScript and Supabase (Postgres).
 
-<a href="https://github.com/fmn00/clinicflow/issues/new?template=request-access.yml"><img src="docs/request-access.svg" height="44" alt="Request access to the code"></a>
+<a href="https://github.com/fmn00/clinic-patient-records/issues/new?template=request-access.yml"><img src="docs/request-access.svg" height="44" alt="Request access to the code"></a>
 
 This is a demo project. Every patient, doctor and clinic in it is invented. It is designed around the technical safeguards in the HIPAA Security Rule, and it has not been used with real patient data. See [Before real patients](#before-real-patients).
 
@@ -65,7 +65,7 @@ Software alone does not make a clinic compliant. At minimum:
 
 The code is private. I give access to people who ask.
 
-1. [Request access](https://github.com/fmn00/clinicflow/issues/new?template=request-access.yml) and say who you are and what you need it for. The form is public, so if you would rather not say it here, write to [frrkh00@gmail.com](mailto:frrkh00@gmail.com).
+1. [Request access](https://github.com/fmn00/clinic-patient-records/issues/new?template=request-access.yml) and say who you are and what you need it for. The form is public, so if you would rather not say it here, write to [frrkh00@gmail.com](mailto:frrkh00@gmail.com).
 2. I read every request myself. If I approve it, you get an invitation to a private copy that you can read and run.
 3. Access is for evaluation. Using it in a product or a business needs a license.
 

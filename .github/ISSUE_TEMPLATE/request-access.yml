@@ -1,5 +1,5 @@
 name: Request access to the code
-description: Ask to see the ClinicFlow source code
+description: Ask to see the source code of the clinic scheduling and patient records project
 title: "Access request: "
 body:
   - type: markdown
